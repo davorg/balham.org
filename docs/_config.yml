@@ -1,10 +1,12 @@
 title: "Balham.org"
 description: "The independent guide to Balham — discover local businesses, events, and history in SW12."
 url: "https://balham.org"
+baseurl: ""
 
-remote_theme: mmistakes/minimal-mistakes@4.26.1
+remote_theme: davorg/minimal-improvements@v0.6.1
 
 plugins:
+  - jekyll-remote-theme
   - jekyll-include-cache
   - jekyll-sitemap
   - jekyll-redirect-from
@@ -19,6 +21,30 @@ analytics:
   provider: "google-gtag"
   google:
     tracking_id: "G-YVD72VFTLW"
+
+adsense:
+  enabled: false
+  client: "ca-pub-1486883079150066"
+  defaults:
+    format: auto
+    full_width_responsive: true
+  units:
+    sidebar_1:
+      slot: "7913734679"
+    sidebar_2:
+      slot: "4295065624"
+    sidebar_3:
+      slot: "1692759494"
+
+footer:
+  notice:
+    format: html
+    placement: before_links
+    class: footer-cta
+    content: |
+      <h3>📬 Know a great Balham business or event?</h3>
+      <p>We’re always looking to feature new local cafés, shops, events, and hidden gems.</p>
+      <p><a href="mailto:hello@balham.org">📧 Email us your suggestion</a> and we’ll take a look!</p>
 
 og_image: /images/map.webp  # Default social image
 
