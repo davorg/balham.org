@@ -3,7 +3,7 @@ description: "The independent guide to Balham — discover local businesses, eve
 url: "https://balham.org"
 baseurl: ""
 
-remote_theme: davorg/minimal-improvements@v0.6.1
+remote_theme: davorg/minimal-improvements@v1.0.0
 
 plugins:
   - jekyll-remote-theme
@@ -67,8 +67,28 @@ defaults:
     values:
       layout: single
 
+  - scope:
+      path: ""
+      type: pages
+    values:
+      post_pagination: false
+
 collections:
   pages:
     output: true
     permalink: /:path/
-
+head:
+  icons:
+    - url: /favicon.ico
+      type: image/x-icon
+    - url: /apple-touch-icon.png
+      rel: apple-touch-icon
+      sizes: 180x180
+    - url: /favicon-96x96.png
+      type: image/png
+      sizes: 96x96
+    - url: /favicon.svg
+      type: image/svg+xml
+      sizes: any
+  manifest: /site.webmanifest
+  theme_color: "#ffffff"
